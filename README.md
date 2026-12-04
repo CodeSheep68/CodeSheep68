@@ -7,4 +7,4 @@ I'm a CS + Business Admin student at Northeastern University, interested in full
 - **LabelAI** – AI-assisted image annotation platform
 
 **Coding Languages**
-Python, Java, Javascript, SQL
+Python, Java, JavaScript, TypeScript, SQL
